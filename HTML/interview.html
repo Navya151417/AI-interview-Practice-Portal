@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Interview</title>
+
+<link rel="stylesheet" href="../CSS/interview.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h2 id="subject"></h2>
+
+<div id="timer">30:00</div>
+
+</header>
+
+<div class="container">
+<h3 id="progress"></h3>
+<div class="progress-bar">
+
+    <div id="progressFill"></div>
+
+</div>
+<h1 id="question"></h1>
+
+
+
+<div id="options"></div>
+<textarea
+    id="hrAnswer"
+    placeholder="Type your answer here..."
+    spellcheck="false"
+    rows="8"
+    style="display:none; width:100%; margin-top:20px; padding:15px; font-size:16px; border-radius:10px;">
+</textarea>
+<div class="buttons">
+
+    <button id="previousBtn" onclick="previousQuestion()">
+        Previous
+    </button>
+
+    <button id="nextBtn" onclick="nextQuestion()">
+        Next
+    </button>
+
+    <button id="submitBtn"
+            onclick="submitInterview()"
+            style="display:none;">
+        Submit
+    </button>
+
+</div>
+
+<script src="../JS/questions.js"></script>
+
+<script src="../JS/interview.js"></script>
+
+</body>
+
+</html>

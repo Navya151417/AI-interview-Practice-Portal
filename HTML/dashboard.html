@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="../CSS/dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <h2>AI Interview Practice Portal</h2>
+
+    <div>
+
+        <span id="username"></span>
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+</header>
+
+<section class="dashboard">
+
+<h1>Welcome to AI Interview Practice Portal</h1>
+
+<div class="stats">
+
+<div class="stat-card">
+
+<h2>📚 Interviews</h2>
+
+<p id="completedInterview">0</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>🏆 Best Score</h2>
+
+<p id="bestScore">0%</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>📈 Average</h2>
+
+<p id="averageScore">0%</p>
+
+</div>
+
+</div>
+
+<h2 class="title">Choose Interview Category</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>☕ Java</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('Java')">
+
+Start
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>🌐 HTML</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('HTML')">
+
+Start
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>🎨 CSS</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('CSS')">
+
+Start
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>⚡ JavaScript</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('JavaScript')">
+
+Start
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>⚛ React</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('React')">
+
+Start
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 Aptitude</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('Aptitude')">
+
+Start
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>👨‍💼 HR</h2>
+
+<p>10 Questions</p>
+
+<button onclick="startInterview('HR')">
+
+Start
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="../JS/dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Result</title>
+
+    <link rel="stylesheet" href="../CSS/result.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <h1>🎉 Interview Completed</h1>
+
+    <div class="result-card">
+
+        <h2 id="userName"></h2>
+
+        <h3 id="subjectName"></h3>
+
+        <div class="score-box">
+
+            <h1 id="score"></h1>
+
+            <p>Overall Performance</p>
+
+        </div>
+        <h3 id="correct"></h3>
+
+<h3 id="wrong"></h3>
+
+        <button onclick="downloadCertificate()">
+            Download Certificate
+        </button>
+<button onclick="reviewAnswers()">
+
+Review Answers
+
+</button>
+        <button onclick="goDashboard()">
+            Back To Dashboard
+        </button>
+
+    </div>
+
+</div>
+<script src="../JS/questions.js"></script>
+
+<script src="../JS/result.js"></script>
+
+
+
+</body>
+</html>
